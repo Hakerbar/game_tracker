@@ -3,8 +3,6 @@ import math
 import random
 import pygame
 import os
-import math
-import random
 pygame.init()
 
 W, H = 1080, 800
